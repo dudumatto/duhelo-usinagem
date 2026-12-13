@@ -4,15 +4,19 @@ import type { Landing } from "./serviceLandings";
 export const localLandings: Landing[] = [
   {
     slug: "usinagem-santa-barbara-doeste",
-    lastModified: "2026-11-11",
+    lastModified: "2026-12-12",
     title: "Serviços de usinagem em Santa Bárbara d'Oeste | Duhelo",
     description: "Oficina em Santa Bárbara d'Oeste para usinagem sob desenho ou amostra e recuperação de peças para manutenção industrial.",
     h1: "Usinagem em Santa Bárbara d'Oeste",
     cardTitle: "Usinagem em Santa Bárbara d'Oeste",
     cardDescription: "Atendimento para fabricação e manutenção industrial com avaliação de amostras na oficina.",
     cover: "flange",
-    intro: `A ${BRAND} fabrica peças sob desenho técnico ou amostra e recupera componentes para manutenção industrial em ${CITY}. A oficina atende peças únicas e lotes.`,
+    intro: `A ${BRAND} presta serviços de usinagem geral e de precisão em ${CITY} e região. Fabrica peças sob desenho técnico ou amostra e recupera componentes para manutenção industrial, de peças únicas a lotes.`,
     sections: [
+      {
+        h2: "Usinagem geral, fabricação e recuperação de peças",
+        body: "A oficina avalia peças para torneamento convencional ou CNC, fresamento, fabricação sob medida e recuperação de componentes, conforme a geometria e a aplicação. São atendidos eixos, buchas, flanges e outras peças industriais em aço carbono, aço inox, alumínio, bronze, latão, UHMW e nylon. Envie o desenho ou fotos da amostra para confirmar o processo e as condições do orçamento.",
+      },
       {
         h2: "Quando procurar uma oficina na cidade",
         body: "Uma oficina local faz sentido quando a equipe de manutenção precisa apresentar uma peça física, mostrar onde ela trabalha ou discutir uma medida que o desenho antigo não registra. Para uma solicitação que parte do Distrito Industrial de Cillo, por exemplo, envie as fotos antes de organizar o deslocamento. Assim é possível combinar como apresentar a amostra e decidir quais outras peças do conjunto vale levar junto.",

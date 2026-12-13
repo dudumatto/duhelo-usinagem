@@ -1,18 +1,19 @@
 ---
 slug: "usinagem-perto-de-mim"
 date: "2026-11-11"
+updated: "2026-12-12"
 title: "Usinagem perto de mim: como escolher uma empresa confiável"
-seoTitle: "Usinagem perto de mim: como escolher uma empresa confiável"
-description: "Compare oficinas de usinagem pelo tipo de peça, pelas medidas de encaixe e pelo que o orçamento inclui. Saiba o que enviar para cotar."
+seoTitle: "Usinagem perto de mim: atendimento em Santa Bárbara"
+description: "Procura usinagem perto de você? Veja o que comparar e como pedir orçamento à Duhelo, em Santa Bárbara d’Oeste, para fabricar ou recuperar uma peça."
 category: "Atendimento regional"
 keyword: "usinagem perto de mim"
-service: "usinagem-de-precisao"
+service: "usinagem-santa-barbara-doeste"
 coverAlt: "Peças sob medida ao lado de um desenho de referência"
 ---
 
 Ao buscar por “usinagem perto de mim”, escolha uma oficina que trabalhe com o tipo de peça de que você precisa. Antes de fechar o pedido, combine como serão verificadas as medidas que definem o encaixe.
 
-A proximidade ajuda quando é preciso apresentar a amostra, conferir um conjunto ou combinar a retirada da peça. A Duhelo Usinagem fica em Santa Bárbara d’Oeste, SP, e trabalha com [usinagem de precisão sob desenho ou amostra](/usinagem-de-precisao) e recuperação de componentes. Para comparar propostas, envie a mesma referência, a quantidade e as condições de uso a cada oficina.
+A proximidade ajuda quando é preciso apresentar a amostra, conferir um conjunto ou combinar a retirada da peça. A Duhelo Usinagem fica em Santa Bárbara d’Oeste, SP, e atende empresas da cidade e região com [serviços de usinagem em Santa Bárbara d’Oeste](/usinagem-santa-barbara-doeste), [usinagem de precisão sob desenho ou amostra](/usinagem-de-precisao) e [recuperação de eixos e buchas](/recuperacao-de-eixos-e-buchas). Para comparar propostas, envie a mesma referência, a quantidade e as condições de uso a cada oficina.
 
 ## A oficina faz o tipo de serviço que você precisa?
 
