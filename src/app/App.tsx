@@ -168,7 +168,7 @@ export default function App() {
             <Zone letter="B" />
             <div className="section-head">
               <h2 id="services-title">Serviços de usinagem</h2>
-              <p>Fabricamos peças únicas e lotes sob desenho ou amostra. Para manutenção, recuperamos ou refazemos componentes desgastados.</p>
+              <p>Fabricamos peças únicas e lotes sob desenho ou amostra. Para manutenção, recuperamos ou refazemos componentes desgastados. Atendemos <a href="/usinagem-santa-barbara-doeste">Santa Bárbara d’Oeste</a> e <a href="/usinagem-americana">empresas de Americana</a>.</p>
             </div>
 
             <ol className="parts-list">
