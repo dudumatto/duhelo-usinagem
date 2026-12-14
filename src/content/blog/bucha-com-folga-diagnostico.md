@@ -1,9 +1,10 @@
 ---
 slug: "bucha-com-folga-diagnostico"
-title: "Bucha com folga: o que verificar primeiro"
-seoTitle: "Bucha com folga: o que verificar primeiro"
+title: "Bucha com folga: como identificar a origem e o que medir"
+seoTitle: "Bucha com folga: como medir eixo e alojamento | Duhelo"
 date: "2026-11-14"
-description: "Saiba como investigar a origem da folga entre bucha, eixo e alojamento antes de fabricar uma reposição."
+updated: "2026-12-14"
+description: "Investigue se a folga vem da bucha, do eixo ou do alojamento e quais medidas e peças levar para avaliar a reposição."
 category: "Manutenção e recuperação"
 keyword: "bucha com folga"
 service: "recuperacao-de-eixos-e-buchas"

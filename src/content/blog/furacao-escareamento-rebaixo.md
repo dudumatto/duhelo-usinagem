@@ -1,9 +1,10 @@
 ---
 slug: "furacao-escareamento-rebaixo"
-title: "Furação, escareamento e rebaixo em peças"
-seoTitle: "Furação, escareamento e rebaixo em peças"
+title: "Furação, escareamento ou rebaixo: o que indicar no desenho"
+seoTitle: "Furação, escareamento e rebaixo: como especificar | Duhelo"
 date: "2026-11-14"
-description: "Entenda como diferenciar um furo, um escareado cônico e um rebaixo para a cabeça do parafuso."
+updated: "2026-12-14"
+description: "Saiba diferenciar furo simples, escareado e rebaixo e quais medidas indicar no desenho técnico antes de enviar a peça para usinagem."
 category: "CNC e fresamento"
 keyword: "furação, escareamento e rebaixo em peças"
 service: "usinagem-cnc-torno-fresamento"

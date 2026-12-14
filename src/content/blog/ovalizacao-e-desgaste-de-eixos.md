@@ -1,9 +1,10 @@
 ---
 slug: "ovalizacao-e-desgaste-de-eixos"
-title: "Ovalização e desgaste de eixos"
-seoTitle: "Ovalização e desgaste de eixos"
+title: "Eixo ovalizado: como medir o desgaste e avaliar recuperação"
+seoTitle: "Eixo ovalizado: como medir desgaste | Duhelo"
 date: "2026-11-14"
-description: "Veja como registrar variações de diâmetro em diferentes posições e evitar copiar uma medida já desgastada."
+updated: "2026-12-14"
+description: "Meça o eixo em diferentes posições, registre onde há desgaste e compare com dimensões de referência antes de avaliar recuperação ou refabricação."
 category: "Manutenção e recuperação"
 keyword: "ovalização e desgaste de eixos"
 service: "recuperacao-de-eixos-e-buchas"
